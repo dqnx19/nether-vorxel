@@ -5,6 +5,7 @@
     "createElement",
     "getCpu",
     "getMemory",
+    "getPartitions",
     "getProtocol",
     "getURLParam",
     "importCSS",
