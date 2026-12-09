@@ -1,6 +1,8 @@
-# Vorxel.js
-
-Vorxel.js is a JavaScript framework that provides useful functions for common web development tasks.
+<div align="center">
+    <img src="img/icons/favicon.png" alt="" width="256" height="256">
+    <h1>Vorxel</h1>
+    <p>A JavaScript library providing useful utilities for web development and Node.js.</p>
+</div>
 
 ## Requirements
 - PowerShell (installing modules and readme files)
