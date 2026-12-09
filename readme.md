@@ -32,6 +32,12 @@ curl -fsSL "https://vorxel.nether.click/install.ps1" | powershell -NoProfile -
 import * as vorxel from "./vorxel/vorxel.js";
 ```
 
+## Libraries
+
+- [Marked.js](https://marked.js.org/)
+- [jsPDF](https://github.com/parallax/jsPDF)
+
+
 ## Developing with Vorxel.js
 
 Visit the [Vorxel.js website](https://vorxel.nether.click/) to explore the available functions and learn how to use them.
