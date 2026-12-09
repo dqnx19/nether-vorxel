@@ -8,7 +8,7 @@ Vorxel.js is a JavaScript framework that provides useful functions for common we
 ## CDN Import
 
 ```javascript
-import * as vorxel from "https://vorxel.nether.click/vorxel.js";
+import * as vorxel from "https://vorxel.nether.click/vorxel/vorxel.js";
 ```
 
 ## Local installation
