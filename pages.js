@@ -41,7 +41,6 @@ Footer.create({
     screens: [
         { image: "img/icons/favicon.png", onclick: () => showHome() },
         { image: "img/links-icons/functions.svg", onclick: () => showFunctions() },
-        { image: "img/links-icons/about.svg", onclick: () => showAbout() }
     ]
 });
 
