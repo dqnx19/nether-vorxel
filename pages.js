@@ -108,12 +108,4 @@ async function showFunctions() {
     }
 }
 
-const readme = await fetch("readme.md").then(text => text.text());
-
-async function showAbout() {
-    vorxel.scrollUp();
-    vorxel.setTitle({ title: "About - vorxel.js" });
-    vorxel.setHTML({ selector: "main", content: vorxel.parseMarkdown({ input: readme }) })
-}
-
 showHome()
