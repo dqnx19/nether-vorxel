@@ -1,71 +1,49 @@
 import * as vorxel from "./vorxel/vorxel.js";
-import * as Headings from "https://web-ui.nether.click/components/js/headings.js"
-import * as Cards from "https://web-ui.nether.click/components/js/cards.js"
-import * as Tabs from "https://web-ui.nether.click/components/js/tabs.js"
+
+import * as App from "https://web-ui.nether.click/components/js/App.js"
+import * as Heading from "https://web-ui.nether.click/components/js/Heading.js";
+import * as Cards from "https://web-ui.nether.click/components/js/Cards.js";
+import * as Tabs from "https://web-ui.nether.click/components/js/Tabs.js";
+import * as Header from "https://web-ui.nether.click/components/js/Header.js";
+import * as Main from "https://web-ui.nether.click/components/js/Main.js";
+import * as Footer from "https://web-ui.nether.click/components/js/Footer.js";
+import * as CopyBox from "https://web-ui.nether.click/components/js/CopyBox.js";
+
+App.useStyles()
+Heading.useStyles();
+Cards.useStyles();
+Tabs.useStyles();
+Header.useStyles();
+Main.useStyles();
+Footer.useStyles();
+CopyBox.useStyles();
+
+CopyBox.setupMarkdown();
+
+App.create({
+    lang: "en",
+    theme: "dark",
+    font: "jetbrains-mono"
+})
 
 window.showHome = showHome
 window.showFunctions = showFunctions
 window.showAbout = showAbout
 
-vorxel.importCSS([
-    { href: "https://web-ui.nether.click/fonts/lexend/lexend.css" },
-    { href: "https://web-ui.nether.click/components/css/app.css" },
-    { href: "https://web-ui.nether.click/components/css/app-drawer.css" },
-    { href: "https://web-ui.nether.click/components/css/copy-box.css" },
-    { href: "https://web-ui.nether.click/components/css/cards.css" },
-    { href: "https://web-ui.nether.click/components/css/footer.css" },
-    { href: "https://web-ui.nether.click/components/css/grouped-list.css" },
-    { href: "https://web-ui.nether.click/components/css/header.css" },
-    { href: "https://web-ui.nether.click/components/css/headings.css" },
-    { href: "https://web-ui.nether.click/components/css/main.css" },
-    { href: "https://web-ui.nether.click/components/css/section.css" },
-    { href: "https://web-ui.nether.click/components/css/tabs.css" }
-])
-
 vorxel.setFavicon({ url: "img/icons/favicon.png" });
 
-vorxel.createElement([
-    {
-        element: "header",
-        parent: document.body
-    },
-    {
-        element: "main",
-        parent: document.body
-    },
-    {
-        element: "footer",
-        parent: document.body
-    }
-]);
+Header.create({ logo: "img/icons/favicon.png" });
+Main.create();
+Footer.create({
+    screens: []
+});
 
-vorxel.setHTML({
-    selector: "header",
-    content: `
-        <div class="app-drawer-wrapper"></div>
-        <button class="logo" onclick="showHome()" title="Displays home page">
-            <img src="img/icons/favicon.png" alt="vorxel.js Logo">
-        </button>
-`});
-
-vorxel.setHTML({
-    selector: "footer",
-    content: `
-    <button onclick="showHome()" title="Displays Home Page">
-        <img src="img/icons/favicon.png" alt="vorxel.js Logo">
-    </button>
-    <button onclick="showFunctions()" title="Displays Functions page">
-        <img src="img/links-icons/functions.svg" alt="Functions page icon">
-    </button>
-    <button onclick="showAbout()" title="Displays About page">
-        <img src="img/links-icons/about.svg" alt="About page icon">
-    </button>
-`});
-
-vorxel.setAttribute({
-    selector: "html",
-    attribute: "lang",
-    value: "en"
+Footer.create({
+    screens: [
+        { image: "img/icons/favicon.png", onclick: () => showHome() },
+        { image: "img/links-icons/functions.svg", onclick: () => showFunctions() },
+        { image: "img/links-icons/about.svg", onclick: () => showAbout() }
+    ]
 });
 
 const pages = await fetch("json/pages.json").then(r => r.json());
@@ -75,10 +53,10 @@ async function showHome() {
     vorxel.setTitle({ title: "Vorxel.js" })
     vorxel.setHTML({ selector: "main", content: "" })
 
-    Headings.create({
+    Heading.create({
         parent: "main",
         level: 1,
-        content: "vorxel.js"
+        content: "Vorxel.js"
     });
 
     Cards.create({
@@ -103,9 +81,9 @@ async function showFunctions() {
     vorxel.setTitle({ title: "Functions - vorxel.js" });
     vorxel.setHTML({ selector: "main", content: "" });
 
-    const functions = await fetch("db.json").then(r => r.json());
+    const functions = await fetch("vorxel/modules.json").then(r => r.json());
 
-    Headings.create({
+    Heading.create({
         level: 1,
         parent: "main",
         content: "Functions"
@@ -125,7 +103,7 @@ async function showFunctions() {
         Tabs.addTab({
             title: func,
             parent: "functions",
-            innerHTML: vorxel.parseMarkdown({ input: readme })
+            innerHTML: App.parseMarkdown({ input: readme })
         });
     }
 }
