@@ -28,7 +28,6 @@ App.create({
 
 window.showHome = showHome
 window.showFunctions = showFunctions
-window.showAbout = showAbout
 
 vorxel.setFavicon({ url: "img/icons/favicon.png" });
 
