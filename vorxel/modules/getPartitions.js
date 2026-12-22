@@ -1,7 +1,7 @@
-import { isNodeJS } from "../internal/isnodejs.js"
-import { isLinux } from "../internal/islinux.js"
-import { isWindows } from "../internal/iswindows.js"
-import { isMacOS } from "../internal/ismacos.js"
+import { isNodeJS } from "../internal/isNodejs.js"
+import { isLinux } from "../internal/isLinux.js"
+import { isWindows } from "../internal/isWindows.js"
+import { isMacOS } from "../internal/isMacos.js"
 
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";

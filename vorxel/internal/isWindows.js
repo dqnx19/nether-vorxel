@@ -1,4 +1,4 @@
-import { isNodeJS } from "./isnodejs.js";
+import { isNodeJS } from "./isNodejs.js";
 
 export function isWindows() {
     if (!isNodeJS()) {

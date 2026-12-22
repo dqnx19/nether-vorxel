@@ -1,4 +1,4 @@
-import { returnReport } from "../internal/returnreport.js";
+import { returnReport } from "../internal/returnReport.js";
 
 export function injectCSS(options = {}) {
     const content = options.content;

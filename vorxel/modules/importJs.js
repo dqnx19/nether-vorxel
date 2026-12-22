@@ -1,4 +1,4 @@
-import { returnReport } from "../internal/returnreport.js";
+import { returnReport } from "../internal/returnReport.js";
 
 export function importJS(options) {
     if (typeof options === "string") {

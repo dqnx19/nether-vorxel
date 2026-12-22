@@ -1,6 +1,6 @@
-import { isNodeJS } from "../internal/isnodejs.js"
-import { returnReport } from "../internal/returnreport.js"
-import { isLinux } from "../internal/islinux.js"
+import { isNodeJS } from "../internal/isNodejs.js"
+import { returnReport } from "../internal/returnReport.js"
+import { isLinux } from "../internal/isLinux.js"
 
 export async function reboot(options = {}) {
     const delay = options.delay ?? 0;
