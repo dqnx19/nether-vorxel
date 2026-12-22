@@ -19,6 +19,7 @@ export { savePDF } from "./modules/savepdf.js";
 export { scrollUp } from "./modules/scrollup.js";
 export { setAttribute } from "./modules/setattribute.js";
 export { setClass } from "./modules/setclass.js";
+export { setData } from "./modules/setdata.js";
 export { setFavicon } from "./modules/setfavicon.js";
 export { setHTML } from "./modules/sethtml.js";
 export { setId } from "./modules/setid.js";
