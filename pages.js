@@ -29,9 +29,9 @@ App.create({
 window.showHome = showHome
 window.showFunctions = showFunctions
 
-vorxel.setFavicon({ url: "img/icons/favicon.png" });
+vorxel.setFavicon({ url: "img/icons/favicon.svg" });
 
-Header.create({ logo: "img/icons/favicon.png" });
+Header.create({ logo: "img/icons/favicon.svg" });
 Main.create();
 Footer.create({
     screens: []
@@ -39,7 +39,7 @@ Footer.create({
 
 Footer.create({
     screens: [
-        { image: "img/icons/favicon.png", onclick: () => showHome() },
+        { image: "img/icons/favicon.svg", onclick: () => showHome() },
         { image: "img/links-icons/functions.svg", onclick: () => showFunctions() },
     ]
 });

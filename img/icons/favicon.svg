@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Vorxel brutalist stepped V logo">
+  <defs>
+    <linearGradient id="v7-amber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="v7-slate" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Solid voxel grid frame -->
+  <rect x="10" y="10" width="100" height="100" rx="20" fill="#09090b"/>
+
+  <!-- Left stepped voxel column -->
+  <rect x="26" y="26" width="16" height="16" rx="3" fill="url(#v7-amber)"/>
+  <rect x="34" y="44" width="16" height="16" rx="3" fill="url(#v7-amber)" opacity="0.9"/>
+  <rect x="42" y="62" width="16" height="16" rx="3" fill="url(#v7-amber)" opacity="0.8"/>
+
+  <!-- Right stepped voxel column -->
+  <rect x="78" y="26" width="16" height="16" rx="3" fill="url(#v7-slate)"/>
+  <rect x="70" y="44" width="16" height="16" rx="3" fill="url(#v7-slate)"/>
+  <rect x="62" y="62" width="16" height="16" rx="3" fill="url(#v7-slate)"/>
+
+  <!-- Highlighted anchor voxel at bottom center -->
+  <rect x="52" y="80" width="16" height="16" rx="3" fill="#fbbf24"/>
+</svg>
