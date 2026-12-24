@@ -46,6 +46,9 @@ Footer.create({
 
 const pages = await fetch("json/pages.json").then(r => r.json());
 
+import { setAppDrawerContent } from "https://nether.click/js/import-app-drawer.js"
+setAppDrawerContent();
+
 async function showHome() {
     vorxel.scrollUp()
     vorxel.setTitle({ title: "Vorxel.js" })
